@@ -47,6 +47,7 @@ Hover the mouse pointer on the image the know the filename. Set this filename (w
 ![totoro_clock.png](thumbnails/totoro_clock.png "totoro_clock.json")
 ![totoro_clock_clear.png](thumbnails/totoro_clock_clear.png "totoro_clock_clear.json")
 ![totoro_night.png](thumbnails/totoro_night.png "totoro_night.json")
+![totoro_lawn.png](thumbnails/totoro_lawn.png "totoro_lawn.json")
 <!-- {{THUMBNAIL}} -->
 
 

@@ -1,0 +1,44 @@
+{
+  "name": "Totoro lawn",
+  "version": 1,
+  "author": "@wan40657819",
+  "bgColor": 0,
+  "delay": 300,
+  "setup": [
+    {
+      "type": "image",
+      "x": 0,
+      "y": 0,
+      "image": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAHlBMVEUlOl4AAABQj7pLYWVYcnckVip1qEJFgjL////n37JYByJtAAADKklEQVR4AZyQMY/aQBSE99A112FCEUo/s9jlySudlPLEFqRLVjqf/4AfPSg2ZbQ5dNuipPG/zezanCXAKTL7MBLz7cwzArrDgSIculLniCm+8JhObgF3cKfnpFtAFLyxiC4AwFhE8AbgOiLUDwDF4wCcu0sXGu5CMXVKroFJd3cEGK4u1+GpcxqAGP6/gaG8s8wFQEGzD2BFpNf0vwCIXALIx4FkVe0ooXGAq+KV8nEAPlf7W0Dc+Vww/2hUPgKsuGLm5nWvRgBfwFsPTEaAwgc0jVLqCqBZqPABzR5Afg1ERFnwYd8EKJpv3Fs01xt3CWR9Raw3Wj9r9/nXsISzAKgMFTM91xCAtx7IjpRagfsmvEbc+ajQ6z7B0jsSTOaB70TPPYGeqAeylATtJDnKAATHf6JPfYIxGYDDMXPWfSOpB3UAfpdWuJ01R6KftITxtW01ms47HMojljTu4Pw73q9VC/3xG5wB695FSfIgHcX380fYgVBYIvcVOyNTUUppnJPLqf5yaltMqz/+a+cKFlZKe3Qy0et2scAgQnkFoGQWxhlLZZmoh1O7OIUI7z/C55eiZlGmRmbGpuqhPet318FcF1wLA4AKmyYt0v30wBNvuea6FrtUSpImlSfkY84dasvbIgDwTVpUFRbwg9MBT9uGA0AvVPxti45O8waiIApvM6kgYFfiK1zAnkHPPzoXFRKJ7TbRgyFgz/PH7jB3WqyvPOBJJDqeBj8D7Nj/SjIzzXfwpinHrxRbSX4C6GBDRL6Bd4k9CGL4DkCqx0aIap9r3ffXkm/PUqKjEkKTrHX+B4AYGJupRu084F73em4l0kEHTjrYcZ3X2et8PQ+YzCTlYDUSCHvffZ7n++v3683OEbsY0y0biQfpnD7hpY3RxfizLxZ2gg3d2kZ7Xdg7w93sxhzGaNQEzZEVHBssuon9UdFuRdbV5jovx+e+wr7kMCQdjoYGKzSMXK47BA2BYKCbde0rDyit6xIMIUAapUndVw32y3mGQGZIGnCS7Hcta8ixr48m0oGQAo7n28+SGoUFs7tyJHOjCwJKccyMGTaYYggmgmHD8CHzL+uWM3jP0ss1AAAAAElFTkSuQmCC"
+    },
+    {
+      "type": "datetime",
+      "content": "d/m",
+      "font": "glcd",
+      "fgColor": 0,
+      "bgColor": 30024,
+      "x": 1,
+      "y": 56
+    },
+    {
+      "type": "datetime",
+      "content": "H:i",
+      "font": "glcd",
+      "fgColor": 0,
+      "bgColor": 30024,
+      "x": 34,
+      "y": 56
+    },
+    {
+      "type": "temperature",
+      "content": "{t}C",
+      "font": "glcd",
+      "fgColor": 0,
+      "bgColor": 21623,
+      "x": 46,
+      "y": 1
+    }
+  ],
+  "sprites": [],
+  "loop": []
+}
