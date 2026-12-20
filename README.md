@@ -44,5 +44,10 @@ Hover the mouse pointer on the image the know the filename. Set this filename (w
 ![clock-club.png](thumbnails/clock-club.png "clock-club.json")
 ![goomba-clockface.png](thumbnails/goomba-clockface.png "goomba-move.json")
 ![umbrella-corporation.png](thumbnails/umbrella-corporation.png "umbrella-corporation.json")
+![totoro_clock.png](thumbnails/totoro_clock.png "totoro_clock.json")
+![totoro_clock_clear.png](thumbnails/totoro_clock_clear.png "totoro_clock_clear.json")
+![totoro_night.png](thumbnails/totoro_night.png "totoro_night.json")
+![totoro_lawn.png](thumbnails/totoro_lawn.png "totoro_lawn.json")
 <!-- {{THUMBNAIL}} -->
+
 
